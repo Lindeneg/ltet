@@ -2,6 +2,8 @@
 
 The court gazette of artificial intelligence. The most powerful men in tech play in a football league, and they score by saying things in public that send the public reaching for its pitchforks.
 
+<img width="1898" height="995" alt="Screenshot 2026-12-11 141211" src="https://github.com/user-attachments/assets/458e3592-7101-40e2-8c99-59b79e599b00" />
+
 ## The rules
 
 - Every quote is real, word for word, and backed by at least two outlets.
