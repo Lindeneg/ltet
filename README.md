@@ -2,8 +2,6 @@
 
 The court gazette of artificial intelligence. The most powerful men in tech play in a football league, and they score by saying things in public that send the public reaching for its pitchforks.
 
-Live at [let-them-eat-tokens.com](https://let-them-eat-tokens.com).
-
 ## The rules
 
 - Every quote is real, word for word, and backed by at least two outlets.
@@ -31,7 +29,3 @@ npm run dev         # http://localhost:3000
 `npm run test:unit` and `npm run test:e2e` run the tests. The e2e layout checks need Chromium once, from `npx playwright install chromium`.
 
 It's TypeScript on Express, rendered on the server, with SQLite through Prisma. A scout looks for new statements once a day and leaves them for the referee to approve. Nothing goes live on its say-so.
-
-[Buy the referee a token](https://ko-fi.com/letthemeattokens).
-
-Unlike our title, every quote here was actually said.
